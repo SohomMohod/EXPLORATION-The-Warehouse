@@ -26,3 +26,10 @@ A huge special thank you to **Elbolilloduro** and all the creators on **itch.io*
 - **walk1 (concrete)** by `aoicpp` — https://freesound.org/s/861817/ — License: Creative Commons 0
 - **walking indoors on concrete floor 1** by `FOSSarts` — https://freesound.org/s/740419/ — License: Creative Commons 0
 - **inspect item.wav** by `niamhd00145229` — https://freesound.org/s/422709/ — License: Creative Commons 0
+- bedsheet short.wav by jerry.berumen -- https://freesound.org/s/511672/ -- License: Creative Commons 0
+
+FaceWash01.wav by Otakua -- https://freesound.org/s/219930/ -- License: Attribution 3.0
+
+microwave dial ding 1 by FOSSarts -- https://freesound.org/s/740227/ -- License: Creative Commons 0
+
+fx_slurpy_juicy_eat.wav by zebraphone -- https://freesound.org/s/35700/ -- License: Attribution 4.0
